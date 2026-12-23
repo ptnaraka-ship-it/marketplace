@@ -15,7 +15,7 @@ export default function Header() {
             </div>
           </Link>
           <div className="hidden md:flex items-center gap-1 text-sm font-medium">📍 Kota Malang ⌄</div>
-          <div className="flex items-center gap-4 text-2xl">
+          <div className="flex items-center gap-2 text-lg shrink-0">
             <Link to="/cart" className="relative">🛒<span className="absolute -top-2 -right-2 bg-yellow-400 text-black text-[11px] font-bold w-5 h-5 rounded-full flex items-center justify-center">2</span></Link>
             <span className="relative">🔔<span className="absolute -top-2 -right-2 bg-yellow-400 text-black text-[11px] font-bold w-5 h-5 rounded-full flex items-center justify-center">1</span></span>
             <span className="w-9 h-9 rounded-full bg-white/30 overflow-hidden flex items-center justify-center text-base">👤</span>
