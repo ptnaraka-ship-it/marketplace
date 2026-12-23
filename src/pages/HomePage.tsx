@@ -52,10 +52,10 @@ export default function HomePage(){
   const [user,setUser]=useState<string|null>(null)
   const [loginName,setLoginName]=useState('')
   const [loginEmail,setLoginEmail]=useState('')
-const [loginWA,setLoginWA]=useState('')
-const [loginStep,setLoginStep]=useState<'form'|'otp'>('form')
-const [generatedOtp,setGeneratedOtp]=useState('')
-const [otpInput,setOtpInput]=useState('')
+  const [loginWA,setLoginWA]=useState('')
+  const [loginStep,setLoginStep]=useState<'form'|'otp'>('form')
+  const [generatedOtp,setGeneratedOtp]=useState('')
+  const [otpInput,setOtpInput]=useState('')
   const [notifRead,setNotifRead]=useState(false)
   const [showOngkir,setShowOngkir]=useState(false)
   const [showReseller,setShowReseller]=useState(false)
@@ -81,7 +81,7 @@ const [otpInput,setOtpInput]=useState('')
     }catch{}
   }
   const playNotif = ()=>{ if(!soundOn) return; tone(880,0,0.35,0.28); tone(1174,0.15,0.45,0.28); tone(1568,0.32,0.6,0.22) }
-    const speakFemale = (text:string)=>{
+  const speakFemale = (text:string)=>{
     try{
       window.speechSynthesis.cancel()
       const voices = window.speechSynthesis.getVoices()
@@ -140,9 +140,9 @@ const [otpInput,setOtpInput]=useState('')
         </div>
       )}
       <div className="bg-white sticky top-0 z-50 shadow-sm">
-        <div className="max-w-[1200px] mx-auto px-4 py-3 flex items-center gap-3 md:gap-6">
+        <div className="max-w-[1200px] mx-auto px-4 flex flex-wrap items-center gap-3 py-2">
           <Link to="/" className="flex items-center gap-2 shrink-0"><span className="w-[38px] h-[38px] bg-[#E31E24] rounded-[10px] flex items-center justify-center text-white font-black text-[24px]">N</span><span className="font-black text-[18px] leading-none hidden md:block">NARAKA STORE</span></Link>
-          <div className="flex-1 flex items-center bg-[#F5F5F5] rounded-full px-4 py-2.5 relative">
+          <div className="order-3 w-full md:order-none md:flex-1 flex items-center bg-gray-100 rounded-full px-4 py-2.5 relative">
             <input value={q} onChange={e=>{setQ(e.target.value); if(e.target.value) scrollTo('produk')}} placeholder="Cari produk, merek, dan kategori..." className="flex-1 bg-transparent outline-none text-[14px]" />
             {q && <button onClick={()=>setQ('')} className="text-gray-400 px-1">✕</button>}
             <button onClick={()=>scrollTo('produk')} className="bg-[#E31E24] text-white w-[28px] h-[28px] rounded-full shrink-0">🔍</button>
@@ -234,7 +234,6 @@ const [otpInput,setOtpInput]=useState('')
             </div>
           ))}</div>}
         </div>
-      </div>
       {showOngkir && (
         <div className="fixed inset-0 bg-black/60 z-[110] flex items-end md:items-center justify-center p-4" onClick={()=>setShowOngkir(false)}>
           <div className="bg-white w-full max-w-[480px] rounded-[16px] p-5" onClick={e=>e.stopPropagation()}>
@@ -369,6 +368,7 @@ const [otpInput,setOtpInput]=useState('')
           </div>
         </div>
       )}
+    </div>
     </div>
   )
 }
