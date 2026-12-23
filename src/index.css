@@ -24,3 +24,23 @@ body{
     max-width: 1200px;
   }
 }
+header nav,
+nav {
+  overflow-x: auto !important;
+  white-space: nowrap !important;
+  scrollbar-width: none !important;
+  -webkit-overflow-scrolling: touch !important;
+}
+
+header nav::-webkit-scrollbar,
+nav::-webkit-scrollbar {
+  display: none !important;
+}
+
+header nav a,
+header nav button,
+nav a,
+nav button {
+  flex-shrink: 0 !important;
+  white-space: nowrap !important;
+}
